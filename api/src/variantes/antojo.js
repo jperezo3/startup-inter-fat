@@ -4,10 +4,10 @@
 
 module.exports = {
   id: "antojo",
-  nombre: "Antojo",
-  eslogan: "Pide tu postre favorito en un minuto",
+  nombre: "Inter-fat",
+  eslogan: "Mientras mas rapido mejor",
   icono: "🧁",
-  color: "#db2777",
+  color: "#6FBDD1",
   tabla: "pedidos",
   titulo: "Nuevo pedido",
   tituloLista: "Pedidos recibidos",
